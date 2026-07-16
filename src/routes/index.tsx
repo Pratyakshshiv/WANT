@@ -617,7 +617,7 @@ function Footer() {
         <div className="mt-16 hairline" />
 
         <div className="mt-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-eyebrow text-muted-foreground">
-          <div>© MMXXVI WANT — All Rights Reserved</div>
+          <div>Concept website designed & developed by Pratyaksh Shivhare</div>
           <div className="flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--accent)] animate-pulse" />
             Coming Soon
